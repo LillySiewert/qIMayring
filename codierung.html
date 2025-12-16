@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Sätze codieren</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Sätze codieren</h1>
+
+<div>
+    <label for="codingMode">Kodierungsmodus:</label>
+    <span id="codingMode">Kodierung - Intercoder</span>
+    <a href="index.html">Zurück zur Startseite</a>
+</div>
+
+<div class="container">
+    <!-- Linke Spalte: Markierte Sätze -->
+    <div class="column">
+        <h3>Markierte Sätze</h3>
+        <div id="markedList"></div>
+    </div>
+
+    <!-- Rechte Spalte: Kodierung -->
+    <div class="column">
+        <h3>Kodierung</h3>
+        <div id="codingSentence"></div>
+        <div>
+            <label for="katASelect">Kategorie A:</label>
+            <select id="katASelect"></select>
+        </div>
+
+        <div id="katBSelectWrapper" style="margin-top: 15px;"></div>
+
+        <button id="saveCodingBtn" style="margin-top: 15px;">Kodierung speichern</button>
+        <button id="exportJson" style="margin-top: 15px;">Complete JSON exportieren</button>
+    </div>
+</div>
+
+<script type="module" src="js/codierung.js"></script>
+</body>
+</html>
